@@ -1,0 +1,6 @@
+recording,first_channel,second_channel,correlation,identical,max_difference
+chb05_06.edf,T8-P8-0,T8-P8-1,1.0,True,0.0
+chb05_13.edf,T8-P8-0,T8-P8-1,0.9999999999999998,True,0.0
+chb05_16.edf,T8-P8-0,T8-P8-1,1.0,True,0.0
+chb05_17.edf,T8-P8-0,T8-P8-1,1.0,True,0.0
+chb05_22.edf,T8-P8-0,T8-P8-1,1.0,True,0.0

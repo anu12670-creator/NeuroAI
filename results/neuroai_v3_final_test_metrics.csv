@@ -1,0 +1,2 @@
+threshold,precision,recall,f1_score,pr_auc,true_positives,false_positives,true_negatives,false_negatives
+0.47,0.07341772151898734,0.9119496855345912,0.1358950328022493,0.6087867957658507,145,1830,1611,14

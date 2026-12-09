@@ -1,0 +1,2 @@
+validation_selected_threshold,validation_precision,validation_recall,validation_f1,validation_pr_auc,test_precision,test_recall,test_f1,test_pr_auc,true_positives,false_positives,true_negatives,false_negatives
+0.2014836072921753,0.8378378378378378,0.6888888888888889,0.7560975609756098,0.7991379694231162,0.06215005599104143,0.6981132075471698,0.1141388174807198,0.513752773174253,111,1675,1766,48

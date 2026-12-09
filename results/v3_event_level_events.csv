@@ -1,0 +1,9 @@
+recording,event_number,seizure_start_seconds,seizure_end_seconds,detected,detection_delay_seconds
+chb05_06.edf,1,417,532,True,-17
+chb05_13.edf,1,1086,1196,True,-96
+chb05_16.edf,1,2317,2413,True,-37
+chb05_17.edf,1,2451,2571,True,-21
+chb05_22.edf,1,2348,2465,True,-1478
+chb08_05.edf,1,2856,3046,True,4
+chb08_13.edf,1,2417,2577,True,-7
+chb08_21.edf,1,2083,2347,True,7

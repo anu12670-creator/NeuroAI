@@ -1,0 +1,11 @@
+recording,patient,duration_hours,actual_seizure_events,detected_seizure_events,missed_seizure_events,alarm_episodes,false_alarm_episodes,false_alarms_per_hour
+chb05_06.edf,chb05,1.0,1,1,0,19,18,18.0
+chb05_13.edf,chb05,1.0,1,1,0,5,4,4.0
+chb05_16.edf,chb05,1.0,1,1,0,10,9,9.0
+chb05_17.edf,chb05,1.0,1,1,0,7,6,6.0
+chb05_22.edf,chb05,1.0,1,1,0,7,6,6.0
+chb08_02.edf,chb08,1.0,0,0,0,10,10,10.0
+chb08_05.edf,chb08,1.0,1,1,0,23,21,21.0
+chb08_11.edf,chb08,1.0,0,0,0,23,23,23.0
+chb08_13.edf,chb08,1.0,1,1,0,26,24,24.0
+chb08_21.edf,chb08,1.0,1,1,0,26,24,24.0

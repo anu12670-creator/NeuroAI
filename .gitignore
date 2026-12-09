@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# EEG datasets
+data/raw/
+data/processed/
+*.edf
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Generated cache
+.streamlit/cache/
+
+# Recovery and backup files
+app_damaged_backup.py
+app_recovered.py
+app_with_pdf.py
+app_recovery.pyc
+recovery disassembly.txt
+report_section.txt
+result.txt
+train_script.txt

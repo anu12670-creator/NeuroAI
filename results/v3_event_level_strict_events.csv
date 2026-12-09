@@ -1,0 +1,9 @@
+recording,event_number,seizure_start_seconds,seizure_end_seconds,overlapping_alarms,valid_alarms,detected_strict,first_valid_alarm_seconds,detection_delay_seconds
+chb05_06.edf,1,417,532,1,1,True,400.0,-17.0
+chb05_13.edf,1,1086,1196,1,0,False,,
+chb05_16.edf,1,2317,2413,1,1,True,2280.0,-37.0
+chb05_17.edf,1,2451,2571,1,1,True,2430.0,-21.0
+chb05_22.edf,1,2348,2465,1,0,False,,
+chb08_05.edf,1,2856,3046,2,2,True,2860.0,4.0
+chb08_13.edf,1,2417,2577,2,2,True,2410.0,-7.0
+chb08_21.edf,1,2083,2347,2,2,True,2090.0,7.0
