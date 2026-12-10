@@ -1,0 +1,10 @@
+streamlit
+mne==1.13.2
+numpy
+pandas
+scipy
+matplotlib
+tensorflow-cpu
+scikit-learn
+reportlab
+joblib
